@@ -1,8 +1,8 @@
-s = input("do you agree?")
+s = input("do you agree?").lower()
 
-s=="y" or s=="Y":
+if s=="y" or s=="yes":
     print("agrees")
-elif s=="n" or s=="N":
+elif s=="n" or s=="no":
     print("disagrees")
 else:
     print("error: invalid input")
